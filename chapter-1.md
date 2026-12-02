@@ -6,3 +6,4 @@ Live how one should live, rather than talking about it just to impress
 5) Recognize that external events are part of broader cosmic order. So fighting what you cannot control is irrational.
 6) Because everyone is sharing same logos, acting in harmony with everyone is like supporting our own logo
 7) logo means word, speech, reason or underlying principle
+8) Instead of correcting people, focus on actual point
