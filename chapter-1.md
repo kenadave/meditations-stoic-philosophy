@@ -29,3 +29,5 @@ Live how one should live, rather than talking about it just to impress
     They stack on track and does not get distracted by random ideas, side projects, or unrelated conversations
     They are not scattered, constantly getting pulled in all directions for every demand and trend
     Comfort in familiarity, routine, and consistency, going to same spots, keeping the same habits, and relying on what they already know ( Slightly critical : resistance in trying new things )
+28) No bathing at strange hours, no cut or color for his clothes, no concern for food.
+29) Completely mastery over his desires : he could enjoy life's pleasures without getting addicted to it and give up them without feeling depreived
